@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <title>API Project: File Metadata Microservice</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="/style.css?v=1.0.1" />
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>API Project: File Metadata Microservice</h1>
+      <div class="usage">Usage:</div>
+      <p class="usage">Please Upload a File ...</p>
+
+      <section class="panel">
+        <form id="uploadForm" enctype="multipart/form-data" method="POST" action="/api/fileanalyse">
+          <div class="form-row">
+            <!-- ВАЖЛИВО: name="upfile" -->
+            <input id="inputfield" type="file" name="upfile" />
+          </div>
+          <div class="form-row">
+            <input id="button" type="submit" value="Upload" class="btn" />
+          </div>
+        </form>
+      </section>
+
+      <div class="footer">
+        by <a href="https://www.freecodecamp.org/" target="_blank" rel="noreferrer">freeCodeCamp</a>
+      </div>
+    </main>
+  </body>
+</html>
